@@ -7,20 +7,10 @@ The goal is to predict the type of failure in industrial machinery based on sens
 **Problem Statement:**  
 In industries, unexpected equipment failures cause costly downtime and safety hazards. Predictive maintenance forecasts failures before they occur, allowing timely repairs.  
 
-**Solution:**  
-We used IBM AutoAI to:
-- Automate data preprocessing, feature engineering, and model selection
-- Train a **multi-class classification model**
-- Deploy the best-performing model as a REST API on IBM Cloud
-
----
-
 ## 📂 Repository Contents
 - **`IBM intership ppt.pptx`** → Final project presentation
 - **`predictive_maintenance.csv`** → Dataset used for model training and evaluation
 - **`README.md`** → Project documentation
-
----
 
 ## 📊 Dataset Information
 Source: [Kaggle – Predictive Maintenance Dataset](https://www.kaggle.com/datasets/shivamb/machine-predictive-maintenance-classification)
@@ -46,29 +36,27 @@ Source: [Kaggle – Predictive Maintenance Dataset](https://www.kaggle.com/datas
 3. **Pipeline Generation:** AutoAI generated and tested multiple models.
 4. **Best Model Selection:**  
    - Algorithm: **Batched Tree Ensemble Classifier (Snap Random Forest Classifier)**
-   - Accuracy: **99.7% (Holdout)**
+   - Accuracy: **92.4% (Holdout)**
 5. **Deployment:** Model deployed as a REST API on IBM Cloud.
 
 ---
 
+**Solution:**  
+We used IBM AutoAI to:
+- Automate data preprocessing, feature engineering, and model selection
+- Train a **multi-class classification model**
+- Deploy the best-performing model as a REST API on IBM Cloud
+
 ## 📈 Results
 **Best Model:** Batched Tree Ensemble Classifier  
-**Accuracy (Holdout):** 99.7%  
-**Feature Importance:**
-1. NewFeature_2 – 38.99%
-2. New_Feature_1_NSFA – 22.08%
-3. Target – 20.35%
-
-**Confusion Matrix Insights:**
-- Perfect classification for most failure types
-- Random Failures had low recall due to small sample size
+**Accuracy (Holdout):** 92.4%  
 
 ---
 
 ## 🚀 Future Scope
 - Collect more data for rare failure types
-- Integrate with real-time IoT sensor data
-- Implement Explainable AI (XAI) for better interpretability
+- Collaborate with smart city platforms for real-time traffic-aware servicing schedules and energy-efficient operations.
+- Explore self-learning models that adjust to wear patterns without retraining.
 
 ---
 
@@ -76,3 +64,4 @@ Source: [Kaggle – Predictive Maintenance Dataset](https://www.kaggle.com/datas
 - Dataset: [Kaggle – Predictive Maintenance Classification](https://www.kaggle.com/datasets/shivamb/machine-predictive-maintenance-classification)
 - IBM watsonx.ai Documentation: [IBM Cloud AutoAI](https://cloud.ibm.com/catalog/services/watsonx-ai)
 - Industry research on predictive maintenance
+
